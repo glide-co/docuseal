@@ -10,3 +10,8 @@
     <%= t('sent_using_product_name_open_source_software_html', product_url: "#{Docuseal::PRODUCT_EMAIL_URL}/open", product_name: Docuseal.product_name) %>
   <% end %>
 </p>
+<p>
+  <%# Glide fork: original DocuSeal attribution kept in every email per LICENSE_ADDITIONAL_TERMS section 7(b). %>
+  <%= t('powered_by') %>
+  <a href="<%= Docuseal::PRODUCT_URL %>/open">DocuSeal</a> - <%= t('open_source_documents_software') %>
+</p>

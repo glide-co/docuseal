@@ -1047,7 +1047,7 @@ module Submissions
     end
 
     def info_creator
-      "#{Docuseal.product_name} (#{Docuseal::PRODUCT_URL})"
+      "#{Docuseal.product_name} (#{Docuseal::SOURCE_CODE_URL})"
     end
 
     def detached_signature?(_submitter)

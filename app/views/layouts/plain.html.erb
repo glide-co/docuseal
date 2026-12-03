@@ -16,6 +16,7 @@
     <main>
       <%= yield %>
     </main>
+    <%= render 'shared/glide_footer' %>
     <turbo-frame id="modal"></turbo-frame>
     <% if flash.present? %><%= render 'shared/flash' %><% end %>
   </body>

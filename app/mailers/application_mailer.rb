@@ -1,7 +1,8 @@
 # frozen_string_literal: true
 
 class ApplicationMailer < ActionMailer::Base
-  default from: 'DocuSeal <info@docuseal.com>'
+  # Glide fork: sender is env-configurable; SMTP_FROM / account SMTP settings still override at delivery time.
+  default from: ENV.fetch('MAILER_FROM', 'Glide Sign <sign@glide.co>')
   layout 'mailer'
 
   register_interceptor ActionMailerConfigsInterceptor

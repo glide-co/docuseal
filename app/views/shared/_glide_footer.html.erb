@@ -1,0 +1,10 @@
+<%# Glide fork footer: AGPLv3 section 13 source offer + original DocuSeal attribution.
+    Rendered by the application, plain and form layouts so it appears on every page.
+    Signing pages already show the attribution partial above, so they pass with_attribution: false. %>
+<footer class="max-w-6xl mx-auto px-4 md:px-2 pt-2 pb-6 text-center text-sm opacity-70">
+  <%= Docuseal.product_name %>
+  <% if local_assigns.fetch(:with_attribution, true) %>
+    · <%= t('powered_by') %> <a href="<%= Docuseal::PRODUCT_URL %>" class="underline" target="_blank" rel="noopener">DocuSeal</a>
+  <% end %>
+  · <a href="<%= Docuseal::SOURCE_CODE_URL %>" class="underline" target="_blank" rel="noopener">Source code</a>
+</footer>

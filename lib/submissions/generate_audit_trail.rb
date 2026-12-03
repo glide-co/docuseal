@@ -44,7 +44,7 @@ module Submissions
 
         io = StringIO.new
 
-        document.trailer.info[:Creator] = "#{Docuseal.product_name} (#{Docuseal::PRODUCT_URL})"
+        document.trailer.info[:Creator] = "#{Docuseal.product_name} (#{Docuseal::SOURCE_CODE_URL})"
 
         if pkcs
           sign_params = {

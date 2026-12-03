@@ -4,9 +4,14 @@ module Docuseal
   PRODUCT_URL = 'https://www.docuseal.com'
   PRODUCT_EMAIL_URL = ENV.fetch('PRODUCT_EMAIL_URL', PRODUCT_URL)
   NEWSLETTER_URL = "#{PRODUCT_URL}/newsletters".freeze
-  PRODUCT_NAME = 'DocuSeal'
+  # Glide fork branding (see docs/GLIDE-FORK.md). The original "Powered by
+  # DocuSeal" attribution is pinned as a literal in the attribution partials
+  # and is NOT affected by PRODUCT_NAME.
+  PRODUCT_NAME = ENV.fetch('PRODUCT_NAME', 'Glide Sign')
+  # Public source of this fork (AGPLv3 section 13 "Source code" footer link).
+  SOURCE_CODE_URL = ENV.fetch('SOURCE_CODE_URL', 'https://github.com/glide-co/docuseal')
   DEFAULT_APP_URL = ENV.fetch('APP_URL', 'http://localhost:3000')
-  GITHUB_URL = 'https://github.com/docusealco/docuseal'
+  GITHUB_URL = ENV.fetch('GITHUB_URL', 'https://github.com/glide-co/docuseal')
   DISCORD_URL = 'https://discord.gg/qygYCDGck9'
   TWITTER_URL = 'https://twitter.com/docusealco'
   TWITTER_HANDLE = '@docusealco'
