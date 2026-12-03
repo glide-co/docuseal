@@ -71,6 +71,8 @@ one-liners where theming hooks did not exist:
   `tailwind.config.js` and compiled packs untouched.
 - Titles/meta: `_title`, `_html_title`, `_head_tags`, `_meta` use
   `Docuseal.product_name`; PWA manifest + `theme-color` use Glide cream.
+- Dashboard tour card: `welcome_to_docuseal` replaced with the existing
+  `welcome_to_product_name` i18n key so it reads "Welcome to Glide Sign".
 - Landing page: product name, fork releases/repo links.
 - Upsell removed: settings "Upgrade" console button
   (`shared/_navbar_buttons`) and the `/upgrade` anchor in the bulk-send notice
